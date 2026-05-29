@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Tailwind Landing Page</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- HEADER -->
+  <header class="bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+      <!-- Logo -->
+      <h1 class="text-2xl font-bold text-indigo-600">
+        CompanyLogo
+      </h1>
+
+      <!-- Navigation -->
+      <nav class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="#" class="hover:text-indigo-600 transition">Features</a>
+        <a href="#" class="hover:text-indigo-600 transition">Testimonials</a>
+        <a href="#" class="hover:text-indigo-600 transition">Pricing</a>
+        <a href="#" class="hover:text-indigo-600 transition">Contact</a>
+      </nav>
+
+      <!-- Mobile Button -->
+      <button class="md:hidden text-indigo-600">
+        ☰
+      </button>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-24 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+
+      <h2 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+        Transform Your Business
+      </h2>
+
+      <p class="text-lg md:text-xl text-gray-200 mb-8">
+        Elevate your online presence with our cutting-edge solutions
+      </p>
+
+      <button class="bg-white text-indigo-600 px-8 py-3 rounded-full font-semibold hover:scale-105 transition">
+        Get Started
+      </button>
+
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+
+      <h2 class="text-3xl font-bold text-center mb-14">
+        Why Choose Us
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- CARD -->
+        <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl transition">
+          <div class="text-yellow-500 text-3xl mb-4">⚡</div>
+          <h3 class="text-xl font-semibold mb-3">Lightning Fast</h3>
+          <p class="text-gray-600">
+            Experience blazing fast performance with our optimized solutions.
+          </p>
+        </div>
+
+        <!-- CARD -->
+        <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl transition">
+          <div class="text-red-500 text-3xl mb-4">🛡️</div>
+          <h3 class="text-xl font-semibold mb-3">Secure</h3>
+          <p class="text-gray-600">
+            Your data is protected with enterprise-grade security.
+          </p>
+        </div>
+
+        <!-- CARD -->
+        <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl transition">
+          <div class="text-blue-500 text-3xl mb-4">💎</div>
+          <h3 class="text-xl font-semibold mb-3">Premium Quality</h3>
+          <p class="text-gray-600">
+            Unmatched quality that sets us apart from competitors.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="bg-white py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+
+      <h2 class="text-3xl font-bold text-center mb-14">
+        What Our Clients Say
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- TESTIMONIAL -->
+        <div class="bg-gray-100 p-8 rounded-2xl">
+          <p class="text-gray-700 mb-6">
+            “The best decision we made for our business. The results have been incredible.”
+          </p>
+
+          <div class="flex items-center gap-4">
+            <img src="https://i.pravatar.cc/50?img=1"
+                 class="w-12 h-12 rounded-full">
+
+            <div>
+              <h4 class="font-semibold">John Smith</h4>
+              <p class="text-sm text-gray-500">CEO, TechCorp</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TESTIMONIAL -->
+        <div class="bg-gray-100 p-8 rounded-2xl">
+          <p class="text-gray-700 mb-6">
+            “Outstanding service and support. They truly understand our needs.”
+          </p>
+
+          <div class="flex items-center gap-4">
+            <img src="https://i.pravatar.cc/50?img=2"
+                 class="w-12 h-12 rounded-full">
+
+            <div>
+              <h4 class="font-semibold">Sarah Johnson</h4>
+              <p class="text-sm text-gray-500">Founder, Design Studio</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+
+      <h2 class="text-3xl font-bold text-center mb-14">
+        Simple, Transparent Pricing
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- PLAN -->
+        <div class="bg-white p-8 rounded-2xl shadow">
+          <h3 class="text-2xl font-bold mb-4">Starter</h3>
+
+          <div class="text-5xl font-bold mb-6">
+            $29
+            <span class="text-lg text-gray-500">/mo</span>
+          </div>
+
+          <ul class="space-y-3 text-gray-600 mb-8">
+            <li>✔ Basic Features</li>
+            <li>✔ Email Support</li>
+            <li>✔ Basic Analytics</li>
+          </ul>
+
+          <button class="w-full bg-indigo-600 text-white py-3 rounded-xl hover:bg-indigo-700 transition">
+            Get Started
+          </button>
+        </div>
+
+        <!-- PLAN -->
+        <div class="bg-white p-8 rounded-2xl shadow-2xl border-2 border-indigo-600 scale-105">
+          <h3 class="text-2xl font-bold mb-4">Professional</h3>
+
+          <div class="text-5xl font-bold mb-6">
+            $99
+            <span class="text-lg text-gray-500">/mo</span>
+          </div>
+
+          <ul class="space-y-3 text-gray-600 mb-8">
+            <li>✔ Advanced Features</li>
+            <li>✔ Unlimited Projects</li>
+            <li>✔ Priority Support</li>
+          </ul>
+
+          <button class="w-full bg-indigo-600 text-white py-3 rounded-xl hover:bg-indigo-700 transition">
+            Get Started
+          </button>
+        </div>
+
+        <!-- PLAN -->
+        <div class="bg-white p-8 rounded-2xl shadow">
+          <h3 class="text-2xl font-bold mb-4">Enterprise</h3>
+
+          <div class="text-5xl font-bold mb-6">
+            $299
+            <span class="text-lg text-gray-500">/mo</span>
+          </div>
+
+          <ul class="space-y-3 text-gray-600 mb-8">
+            <li>✔ Custom Features</li>
+            <li>✔ Dedicated Support</li>
+            <li>✔ SLA Agreement</li>
+          </ul>
+
+          <button class="w-full bg-indigo-600 text-white py-3 rounded-xl hover:bg-indigo-700 transition">
+            Contact Sales
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="bg-white py-20 px-6">
+    <div class="max-w-3xl mx-auto">
+
+      <h2 class="text-3xl font-bold text-center mb-12">
+        Get in Touch
+      </h2>
+
+      <form class="space-y-6">
+
+        <input type="text"
+               placeholder="Name"
+               class="w-full border border-gray-300 rounded-xl px-5 py-4 outline-none focus:ring-2 focus:ring-indigo-500">
+
+        <input type="email"
+               placeholder="Email"
+               class="w-full border border-gray-300 rounded-xl px-5 py-4 outline-none focus:ring-2 focus:ring-indigo-500">
+
+        <textarea rows="5"
+                  placeholder="Message"
+                  class="w-full border border-gray-300 rounded-xl px-5 py-4 outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+
+        <button class="w-full bg-indigo-600 text-white py-4 rounded-xl hover:bg-indigo-700 transition">
+          Send Message
+        </button>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 text-gray-300 py-16 px-6">
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-10">
+
+      <!-- ABOUT -->
+      <div>
+        <h3 class="text-2xl font-bold text-white mb-4">
+          CompanyLogo
+        </h3>
+
+        <p class="text-gray-400">
+          Transform your business with our cutting-edge solutions.
+        </p>
+      </div>
+
+      <!-- LINKS -->
+      <div>
+        <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Features</a></li>
+          <li><a href="#" class="hover:text-white">Testimonials</a></li>
+          <li><a href="#" class="hover:text-white">Pricing</a></li>
+          <li><a href="#" class="hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- LEGAL -->
+      <div>
+        <h4 class="text-white font-semibold mb-4">Legal</h4>
+
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-white">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <!-- SOCIAL -->
+      <div>
+        <h4 class="text-white font-semibold mb-4">Connect</h4>
+
+        <div class="flex gap-4">
+          <a href="#" class="hover:text-white">Twitter</a>
+          <a href="#" class="hover:text-white">LinkedIn</a>
+          <a href="#" class="hover:text-white">Facebook</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="border-t border-gray-800 mt-12 pt-6 text-center text-gray-500">
+      © 2026 CompanyLogo. All rights reserved.
+    </div>
+
+  </footer>
+
+</body>
+</html>
